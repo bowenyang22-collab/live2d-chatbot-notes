@@ -1,0 +1,51 @@
+# 本仓库只保存方法文档，防止误提交素材和密钥
+
+# 视频/音频/图片
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.tiff
+
+# 图像工程与 Live2D 模型
+*.psd
+*.psb
+*.p2l
+*.p2lrt
+*.moc3
+*.cmo3
+*.can3
+*.model3.json
+*.exp3.json
+*.motion3.json
+*.physics3.json
+*.pose3.json
+*.zip
+
+# 素材与本地工作目录
+assets/
+models/
+voices/
+audio/
+video/
+frames/
+art/
+
+# 本地 Agent 配置与密钥
+.codex/
+.env
+.env.*
+*.local
+*.local.*
+config.toml
